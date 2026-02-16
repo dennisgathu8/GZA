@@ -1,0 +1,9 @@
+/target/
+/.lein-repl-history
+/classes/
+/checkouts/
+/profiles.clj
+/.nrepl-port
+/.cpcache/
+/log/
+*.log
